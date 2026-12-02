@@ -1,0 +1,18 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Godot-specific ignores
+*.translation
+
+# Mono / C# specific ignores
+.mono/
+data_*/
+mono_crash.*.json
+bin/
+obj/
+.vs/
+*.csproj.old
+*.user
+*.suo
+*.sln.docstates
